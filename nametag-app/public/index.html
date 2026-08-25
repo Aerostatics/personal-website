@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nametag Studio</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <h1>Nametag<span>Studio</span></h1>
+  <div class="stats" id="stats"></div>
+  <nav class="tabs">
+    <button class="tab is-active" data-view="customers">Customers</button>
+    <button class="tab" data-view="queue">Print queue</button>
+  </nav>
+</header>
+
+<main>
+  <!-- ── customers view ─────────────────────────────────────────── -->
+  <section id="view-customers" class="view">
+    <aside class="list-pane">
+      <div class="pane-head">
+        <input id="search" type="search" placeholder="Search customers…" autocomplete="off">
+        <button id="new-customer" class="btn-icon" title="New customer">+</button>
+      </div>
+      <ul id="customer-list" class="list"></ul>
+    </aside>
+
+    <div class="detail-pane" id="detail">
+      <p class="empty">Select a customer, or add one with <b>+</b>.</p>
+    </div>
+  </section>
+
+  <!-- ── queue view ─────────────────────────────────────────────── -->
+  <section id="view-queue" class="view" hidden>
+    <div class="queue-pane">
+      <div class="pane-head">
+        <input id="queue-search" type="search" placeholder="Search tags or customers…" autocomplete="off">
+        <select id="queue-status">
+          <option value="">All statuses</option>
+          <option value="new">New</option>
+          <option value="printing">Printing</option>
+          <option value="done">Done</option>
+          <option value="shipped">Shipped</option>
+        </select>
+      </div>
+      <div id="queue-list" class="queue-list"></div>
+    </div>
+  </section>
+</main>
+
+<script src="/app.js"></script>
+</body>
+</html>
