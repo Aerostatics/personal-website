@@ -1,0 +1,15 @@
+{
+  "name": "nametag-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal customer + name tag order manager for a 3D printing business",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js",
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
